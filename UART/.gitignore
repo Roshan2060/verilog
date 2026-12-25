@@ -1,0 +1,17 @@
+# Simulation outputs
+*.vcd
+*.vvp
+*.fst
+*.out
+
+# Simulation executables
+uart
+uart_sim
+fifo_sim
+uart_fifo_sim
+
+# macOS files
+.DS_Store
+
+# Editor files
+.vscode/
